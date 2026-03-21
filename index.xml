@@ -13,6 +13,62 @@
     </image>
     
     <item>
+      <title>🎉 Our paper on parametric and predictive uncertainty quantification in the E3SM Land Model has been published in JAMES!</title>
+      <link>https://zhongjingjiang.github.io/post/202603_james/</link>
+      <pubDate>Tue, 17 Mar 2026 00:00:00 +0000</pubDate>
+      <guid>https://zhongjingjiang.github.io/post/202603_james/</guid>
+      <description>&lt;p&gt;Welcome 👋&lt;/p&gt;
+
+
+
+&lt;details class=&#34;print:hidden xl:hidden&#34; open&gt;
+  &lt;summary&gt;Table of Contents&lt;/summary&gt;
+  &lt;div class=&#34;text-sm&#34;&gt;
+  &lt;nav id=&#34;TableOfContents&#34;&gt;
+  &lt;ul&gt;
+    &lt;li&gt;&lt;a href=&#34;#summary&#34;&gt;Summary&lt;/a&gt;&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/nav&gt;
+  &lt;/div&gt;
+&lt;/details&gt;
+
+&lt;h2 id=&#34;summary&#34;&gt;Summary&lt;/h2&gt;
+&lt;p&gt;Our paper, “A Framework for Parametric and Predictive Uncertainty Quantification in the E3SM Land Model: Assessing Site and Observable Generalizability,” has been published in the Journal of Advances in Modeling Earth Systems (JAMES)!
+In this work, we develop an integrated uncertainty quantification framework that combines parameter perturbation experiments (PPE), statistical emulation, and Bayesian inference to efficiently constrain model parameters and improve predictive capability. Using FLUXNET data from multiple evergreen forest sites, we show that posterior parameter distributions vary substantially across sites and observables, even within the same plant functional type, highlighting the importance of context-dependent observational constraints.
+At the core of this study is a PPE–emulator–MCMC framework that enables scalable uncertainty propagation and Bayesian calibration, transforming traditionally computationally expensive workflows into tractable inference problems. By leveraging a Gaussian process emulator, the framework accelerates simulations by orders of magnitude and supports efficient sensitivity analysis, calibration, and probabilistic prediction.
+This framework further supports model–observation system co-design by enabling OSSE-informed optimal experimental design, helping identify the most informative observations for reducing uncertainty. It also demonstrates the potential of surrogate-based (AI/ML-enabled) approaches for accelerating uncertainty quantification in Earth system models, ultimately strengthening predictive capability for hydrologic and carbon-cycle processes relevant to climate–energy system planning.
+If you are interested, feel free to check out the paper or reach out to discuss!&lt;/p&gt;
+&lt;p&gt;Jiang, Z., Isenberg, N. M., Subba, T., Woo, H.‐M., Serbin, S. P., Urban, N. M., &amp;amp; Kuang, C. (2026). A framework for parametric and predictive uncertainty quantification in the E3SM Land Model: Assessing site and observable generalizability. Journal of Advances in Modeling Earth Systems, 18, e2025MS005562. &lt;a href=&#34;https://doi.org/10.1029/2025MS005562&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://doi.org/10.1029/2025MS005562&lt;/a&gt;&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>🎉 I joined the Editorial Board of Communications Earth &amp; Environment (CEE) in January 2026!</title>
+      <link>https://zhongjingjiang.github.io/post/202601_cee_ebm/</link>
+      <pubDate>Sat, 31 Jan 2026 00:00:00 +0000</pubDate>
+      <guid>https://zhongjingjiang.github.io/post/202601_cee_ebm/</guid>
+      <description>&lt;p&gt;Welcome 👋&lt;/p&gt;
+
+
+
+&lt;details class=&#34;print:hidden xl:hidden&#34; open&gt;
+  &lt;summary&gt;Table of Contents&lt;/summary&gt;
+  &lt;div class=&#34;text-sm&#34;&gt;
+  &lt;nav id=&#34;TableOfContents&#34;&gt;
+  &lt;ul&gt;
+    &lt;li&gt;&lt;a href=&#34;#summary&#34;&gt;Summary&lt;/a&gt;&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/nav&gt;
+  &lt;/div&gt;
+&lt;/details&gt;
+
+&lt;h2 id=&#34;summary&#34;&gt;Summary&lt;/h2&gt;
+&lt;p&gt;I am excited to join the &lt;a href=&#34;https://www.nature.com/commsenv/editorial-board#ZhongjingJiang&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Editorial Board of Communications Earth &amp;amp; Environment (CEE)&lt;/a&gt; in January 2026. CEE is a high-impact journal within the Nature Portfolio, publishing research across all areas of Earth, environmental, and planetary sciences.
+In this role, I contribute to the peer review process by handling manuscripts and engaging in the evaluation of interdisciplinary research at the interface of climate science, Earth system modeling, and environmental change. This opportunity allows me to engage more deeply with emerging research directions and contribute to maintaining rigorous scientific standards in the field.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
       <title>🎉 I gave an invited talk at the 2025 ARM/ASR PI meeting UQ and OSSE breakout session on March 5th!</title>
       <link>https://zhongjingjiang.github.io/post/202503_armasr_pi_meeting/</link>
       <pubDate>Wed, 05 Mar 2025 00:00:00 +0000</pubDate>
