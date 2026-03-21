@@ -17,7 +17,7 @@ sections:
       # Show a call-to-action button under your biography? (optional)
       button:
         text: Download CV
-        url: uploads/CV_ZhongjingJiang_20251108.pdf
+        url: uploads/CV_ZhongjingJiang_20260320.pdf
     design:
       css_class: dark
       background:
@@ -36,11 +36,11 @@ sections:
       title: '📚 My Research'
       subtitle: ''
       text: |-
-        My research focuses on addressing the complex challenges posed by climate change, with an emphasis on Earth System Modeling, chemistry-climate interactions, and Uncertainty Quantification (UQ). Drawing on my academic background in applied mathematics and atmospheric science, I am dedicated to advancing our understanding of the intricate relationships within the Earth’s climate system as well as finding sustainable solutions to the world.
+        My research focuses on addressing the complex challenges posed by climate change, with an emphasis on Earth System Modeling, ocean-atmosphere-land interactions, and Uncertainty Quantification (UQ). Drawing on my academic background in applied mathematics and atmospheric science, I am dedicated to advancing our understanding of the intricate relationships within the Earth’s climate system as well as finding sustainable solutions to the world.
         
-        Prior to joining UIUC, I did my postdoc at Brookhaven National Laboratory, where my work spanned the Environmental and Climate Sciences Department and the Computer Science Initiative. This experience provided me with a unique perspective at the intersection of climate science and computational methodologies.
+        Prior to joining UIUC, I was a postdoctoral researcher at Brookhaven National Laboratory, where I worked across the Environmental Science and Technologies Department and the Computing and Data Sciences. This experience strengthened my interdisciplinary perspective at the interface of climate science, applied mathematics, and computational methodologies.
 
-        I envision my research to contribute to both scientific understanding and practical solutions for pressing climate and environmental challenges. My focus lies particularly in terrestrial ecosystems, air quality, climate variability, and improving climate model predictability. By leveraging my interdisciplinary expertise, I aim to unravel the complexities of Earth system and climate modeling, offering insights that enhance scientific knowledge and inform nature-based solutions for mitigating global climate challenges, particularly in the agricultural domain.
+        I envision my research contributing to both scientific understanding and practical solutions to pressing climate and environmental challenges. My focus lies particularly in air quality, climate variability, terrestrial ecosystems, and improving climate model predictability. By leveraging my interdisciplinary expertise, I aim to unravel the complexities of Earth system and climate modeling, offering insights that enhance scientific knowledge and inform nature-based solutions for mitigating global climate challenges.
 
   - block: markdown
     id: papers
@@ -51,12 +51,11 @@ sections:
         
         **Preprint:**
 
-        - **Jiang, Z.**, Isenberg, N., Subba, T., Urban, N., Serbin, S., Kuang, C., Woo, H.: A framework for parametric and predictive uncertainty quantification in the E3SM Land Model: Assessing the impact of site and observable heterogeneity. ESS Open Archive . March 08, 2025.
-
         - Zhu, F., Torbunov, D., Ren, Y., **Jiang, Z.**, Zhao, T., Yogarathnam, A., and Yue, M.: Mitigating Parameter Degeneracy using Joint Conditional Diffusion Model for WECC Composite Load Model in Power Systems, 2024.
 
         **Peer-reviewed publications:**
-
+        
+        - **Jiang, Z.**, Isenberg, N. M., Subba, T., Woo, H.-M., Serbin, S. P., Urban, N. M., and Kuang, C.: A Framework for Parametric and Predictive Uncertainty Quantification in the E3SM Land Model: Assessing Site and Observable Generalizability, J. Adv. Model. Earth Syst., 18, e2025MS005562, https://doi.org/https://doi.org/10.1029/2025MS005562, 2026.
         - **Jiang, Z.**, Li, J., Liu, G., and Zhang, C.: Impact of the Indian Ocean Dipole Mode on Planetary Boundary Layer Ozone in China, Geophys Res Lett, 51, https://doi.org/10.1029/2024GL110108, 2024.
         - Ye, X., Zhang, L., Wang, X., Lu, X., **Jiang, Z.**, Lu, N., Li, D., and Xu, J.: Spatial and temporal variations of surface background ozone in China analyzed with the grid-stretching capability of GEOS-Chem High Performance, Science of the Total Environment, 914, https://doi.org/10.1016/j.scitotenv.2024.169909, 2024.
         - Ying, T., Li, J., **Jiang, Z.**, Liu, G., Zhang, Z., Zhang, L., Dong, Y., and Zhao, C.: Increased aerosol scattering contributes to the recent monsoon rainfall decrease over the Gangetic Plain, Sci. Bull., https://doi.org/10.1016/j.scib.2023.08.052, 2023.

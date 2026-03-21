@@ -46,12 +46,13 @@ profiles:
 
 interests:
   - Earth System Modeling
-  - Agricultural Ecosystem Modeling
-  - Model Data Fusion
+  - Ocean-atmosphere-land interactions
+  - Model Data Integration
   - Uncertainty Quantification, Bayesian Inference
+  - Agricultural Ecosystem Modeling
   - Miscanthus, Bioenergy
   - Sustainable Aviation Fuel (SAF)
-  - Air pollution
+  - Air Quality
   - Climate Change
 
 education:
@@ -87,7 +88,7 @@ work:
     summary: |2-
       Research focus:
       - Earth System Modeling (E3SM, ELM)
-      - Model Data Fusion
+      - Model Data Integration
       - Uncertainty Quantification, Bayesian Inference
       - Observing System Simulation Experiments (OSSE)
 
@@ -189,7 +190,7 @@ awards:
 ---
 
 ## About Me
-Hello! My name is Zhongjing Jiang (姜中景). I am a research scientist at the [Institute for Sustainability, Energy, and Environment (iSEE)](https://sustainability.illinois.edu) at the University of Illinois Urbana-Champaign (UIUC) and the [Center for Advanced Bioenergy and Bioproducts Innovation (CABBI)](https://cabbi.bio), funded by the U.S. Department of Energy. Currently, as a staff member of  [Agroecoystem Sustainability Center (ASC)](https://asc.illinois.edu), I work closely with Prof. [Kaiyu Guan](http://faculty.nres.illinois.edu/~kaiyuguan/) 's group and CABBI colleagues, and my research focuses on agricultural ecosystem modeling and bioenergy systems.
+Hello! My name is Zhongjing Jiang (姜中景). I am a research scientist at the [Institute for Sustainability, Energy, and Environment (iSEE)](https://sustainability.illinois.edu) at the University of Illinois Urbana-Champaign (UIUC) and the [Center for Advanced Bioenergy and Bioproducts Innovation (CABBI)](https://cabbi.bio), funded by the U.S. Department of Energy. Currently, as a staff member of  [Agroecoystem Sustainability Center (ASC)](https://asc.illinois.edu), I work closely with Prof. [Kaiyu Guan](http://faculty.nres.illinois.edu/~kaiyuguan/) 's group and CABBI colleagues, and my research focuses on ecosystem modeling and bioenergy systems. I also serve on the Editorial Board of [Communications Earth & Environment (CEE)](https://www.nature.com/commsenv/editorial-board#ZhongjingJiang), a journal in the Nature Portfolio. 
 
-With a diverse academic background in mathematics, atmospheric science, and environmental studies, and as my work bridges the atmospheric, oceanic, and terrestrial components of the Earth system, I identify myself as an interdisciplinary Earth system scientist. I’m always excited to engage in discussions about atmospheric science, climate change, energy, and sustainability.
+More broadly, my research focuses on Earth system modeling and uncertainty quantification, with an emphasis on ocean–atmosphere–land interactions and carbon–water–energy coupling. Drawing on a diverse academic background spanning mathematics, atmospheric science, and environmental studies, my work bridges the atmospheric, oceanic, and terrestrial components of the Earth system. I identify myself as an interdisciplinary Earth system scientist and am always excited to engage in discussions on atmospheric science, climate change, energy, and sustainability.
 
