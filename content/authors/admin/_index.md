@@ -20,18 +20,18 @@ superuser: true
 highlight_name: true
 
 # Role/position/tagline
-role: Research Scientist
+role: Researcher
 
 # Organizations/Affiliations to display in Biography blox
 organizations:
-  - name: UIUC-iSEE, CABBI
-    url: https://sustainability.illinois.edu/
+  - name: Laboratoire des Sciences du Climat et de l'Environnement (LSCE)
+    url: https://www.lsce.ipsl.fr/
 
 # Social network links
 # Need to use another icon? Simply download the SVG icon to your `assets/media/icons/` folder.
 profiles:
   - icon: at-symbol
-    url: 'mailto:zjiang35@illinois.edu'
+    url: 'mailto:zhongjing.jiang@lsce.ipsl.fr'
     label: E-mail Me
   - icon: academicons/researchgate
     url: https://www.researchgate.net/profile/Zhongjing-Jiang
@@ -46,14 +46,14 @@ profiles:
 
 interests:
   - Earth System Modeling
-  - Ocean-atmosphere-land interactions
-  - Model Data Integration
+  - Land Surface Modeling
+  - Land-atmosphere Interactions
+  - Terrestrial Carbon Cycling
+  - Model-Data Integration
   - Uncertainty Quantification, Bayesian Inference
-  - Agricultural Ecosystem Modeling
-  - Miscanthus, Bioenergy
-  - Sustainable Aviation Fuel (SAF)
-  - Air Quality
-  - Climate Change
+  - Wildfire
+  
+  
 
 education:
   - area: Ph.D. in Atmospheric Physics and Atmospheric Environment
@@ -69,12 +69,23 @@ education:
     date_end: 2017-06-30
 
 work:
+  - position: Researcher
+    company_name: Laboratoire des Sciences du Climat et de l'Environnement (LSCE)
+    company_url: 'https://www.lsce.ipsl.fr/'
+    company_logo: ''
+    date_start: 2026-11-16
+    date_end: ''
+    summary: |2-
+      Research focus:
+      - Earth System and Land Surface Modeling (ORCHIDEE)
+      - Wildfire Modeling and Land–Climate Interactions
+      - Warming-Induced Greenhouse Gas Emissions Model Intercomparison Project (WIEMIP)
   - position: Research Scientist
     company_name: UIUC-iSEE, CABBI
     company_url: 'https://asc.illinois.edu/'
     company_logo: ''
     date_start: 2024-08-19
-    date_end: ''
+    date_end: 2026-10-23
     summary: |2-
       Research focus:
       - Agricultural Ecosystem Modeling
@@ -88,7 +99,7 @@ work:
     summary: |2-
       Research focus:
       - Earth System Modeling (E3SM, ELM)
-      - Model Data Integration
+      - Model-Data Integration
       - Uncertainty Quantification, Bayesian Inference
       - Observing System Simulation Experiments (OSSE)
 
@@ -108,7 +119,7 @@ teaching:
     company_name: School of Physics, Peking University
     summary: |
 
-#Activities
+# Activities
 activity:
   - position: Vice President of the [Brookhaven National Laboratory Association of Students & Postdocs](https://www.bnl.gov/asap/)
     company_name: Brookhaven National Laboratory
@@ -126,7 +137,7 @@ activity:
 skills:
   - name: Technical Skills
     items:
-      - name: E3SM, GEOS-Chem, WRF-Chem
+      - name: CESM, E3SM, ORCHIDEE, GEOS-Chem, WRF-Chem
         description: ''
         percent: 80
         icon: code-bracket
@@ -188,7 +199,13 @@ awards:
     #icon: outliner/medal-2
     summary: |
 ---
-
 ## About Me
-Hello! My name is Zhongjing Jiang (姜中景). I am a research scientist at the [Institute for Sustainability, Energy, and Environment (iSEE)](https://sustainability.illinois.edu) at the University of Illinois Urbana-Champaign (UIUC) and the [Center for Advanced Bioenergy and Bioproducts Innovation (CABBI)](https://cabbi.bio), funded by the U.S. Department of Energy. My research focuses on Earth system modeling and uncertainty quantification, with an emphasis on ocean–atmosphere–land interactions and carbon–water–energy coupling. Drawing on a diverse academic background spanning mathematics, atmospheric science, and environmental studies, my work bridges the atmospheric, oceanic, and terrestrial components of the Earth system. I identify myself as an interdisciplinary Earth system scientist and am always excited to engage in discussions on atmospheric science, climate change, energy, and sustainability. I also serve on the Editorial Board of [Communications Earth & Environment (CEE)](https://www.nature.com/commsenv/editorial-board#ZhongjingJiang), a journal within the Nature Portfolio, where I handle manuscripts related to climate science. 
+
+Hello! My name is Zhongjing Jiang (姜中景). I am a researcher at the [Laboratoire des Sciences du Climat et de l'Environnement (LSCE)](https://www.lsce.ipsl.fr/) in France. I am an interdisciplinary Earth system scientist interested in understanding and predicting interactions among the ocean, atmosphere, and land. My research focuses on Earth system modeling, land–atmosphere interactions, and terrestrial carbon cycling, with particular interests in terrestrial ecosystem processes, wildfire, and climate feedbacks.
+
+To address these scientific questions, I integrate process-based modeling, observations, and AI/ML to advance our understanding and prediction of the Earth system. My methodological interests include model–data integration, uncertainty quantification, and model–observing system co-design.
+
+My academic background spans mathematics, atmospheric science, and environmental studies. Before joining LSCE, I worked as a research scientist at the [University of Illinois Urbana-Champaign (UIUC)](https://illinois.edu/) and as a postdoctoral research associate at [Brookhaven National Laboratory (BNL)](https://www.bnl.gov/). I enjoy interdisciplinary scientific discussions and collaborations on climate change, Earth system science, energy, and sustainability.
+
+I also serve on the Editorial Board of [Communications Earth & Environment (CEE)](https://www.nature.com/commsenv/editorial-board#ZhongjingJiang), a journal within the Nature Portfolio, where I handle manuscripts related to climate science.
 
